@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+tempCodeRunnerFile.py
+*CodeRunnerFile.py
+
+# PyCharm
+.idea/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Training Outputs
+runs/
+
+# Dataset (ignore images and labels)
+dataset/train/
+dataset/validate/
+dataset/test/
+
+# Keep configuration files
+!dataset/classes.txt
+!dataset/data.yaml
+
+# Cache
+.cache/
+
+# Logs
+*.log
+
+# Temporary Files
+*.tmp
